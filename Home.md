@@ -4,6 +4,6 @@
 
 ### [Epica](Epica)
 
-### [Historias de usuario](Historias de usuario)
+### [Historias de usuario](Historias_de_usuario)
 
 ### Diagrama de clases
