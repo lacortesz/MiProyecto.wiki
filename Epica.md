@@ -1,0 +1,1 @@
+Yo como inversionista quiero tener una aplicación que de manera automática realice los trades usando la estrategia de alineación de múltiples marcos de tiempos y siguiendo políticas del fondeador earn2trdade para 17 símbolos de futuros para aplicar al fondeo y posterior operación.
