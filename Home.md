@@ -2,8 +2,8 @@
 
 ### [Enunciado del proyecto](Enunciado_del_proyecto)
 
-### Epica
+### [Epica](Epica)
 
-### HUS
+### Historias de usuario
 
 ### Diagrama de clases
