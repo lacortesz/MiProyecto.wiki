@@ -1,6 +1,6 @@
 ## Documentacion
 
-### [Enunciado del proyecto](Enunciado_del_proyecto)
+### [Enunciado del proyecto](Enunciado del proyecto)
 
 ### Epica
 
