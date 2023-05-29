@@ -1,9 +1,9 @@
-# Documentacion
+## Documentacion
 
-## Enunciado del proyecto
+### Enunciado del proyecto
 
-## Epica
+### Epica
 
-## HUS
+### HUS
 
-## Diagrama de clases
+### Diagrama de clases
