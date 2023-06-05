@@ -1,4 +1,4 @@
 | Id             | Nombre                                                 | Resumen                | 
 | -------------- | ------------------------------------------------------ | ---------------------- | 
-| [HU01](HU01) | Consultar el listado de actores                          | Como usuario visitante quiero navegar el listado de los actores para ver cuáles de estos están asociados a películas que más me interesan         |  
-| [HU02](HU02)           | Consultar la información detallada de un actor         | Como usuario visitante quiero ver el detalle de un actor para ampliar la información sobre él                |  
+| [HU01](HU01) | Determinar tendencia marco de tiempo                         | Como usuario quiero que la aplicacion determine si un marco de tiempo esta en tendencia, y de ser asi, en que tendencia para que sirva para determinar si el instrumento se encuentra en tendencia         |  
+| [HU02](HU02)           | Tendencia instrumento        | Como usuario quiero que la aplicacion determine si un instrumento esta en tendencia, y de ser asi, en que tendencia para que se valide la ejecucion de una orden                |  
