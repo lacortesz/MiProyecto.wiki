@@ -2,6 +2,7 @@
 # Listado valores parametrizables 
 
 |Descripción | Parámetro| Valor por defecto|HU Relacionada|
+|----|-------|-------|------|
 Número de sesiones para cálculo RSI| sesionesRSI|14|[HU06](HU06)|
 Minutos antes de cierre del horario de transacción para cerrar orden| minutosCierreOrdenPorCierreHorario | 5|[HU09](HU09)|
 Minutos antes de evento economico de  para cerrar orden| minutosCierreOrdenPorEvento | 20 |[HU09](HU09)|
