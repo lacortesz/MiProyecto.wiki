@@ -10,5 +10,5 @@
 | [HU08](HU08)           | Creacion de orden        | Como usuario quiero que la aplicacion cree automaticamente la orden de compra o venta cuando se cumplan las condiciones para que valide la hipotesis de comportamiento del mercado  |Si|
 | [HU09](HU09)           | Gestion de orden abierta       | Como usuario quiero que la aplicacion ejecute de manera automatica la estrategia de gestion de la orden para optimizar las ganancias o minimizar las perdidas  |Si|
 | [HU10](HU10)           | Consola de control      | Como usuario quiero que la aplicacion cuente con una consola donde se muestre el estado de la cuenta y el estado de los instrumentos para tener la informacion de manera centralizada y sea facil su consulta  |
-| [HU11](HU11)           | Correlacion de instrumentos      | Como usuario quiero que la aplicacion cuente con la opcion de configurar los instrumentos que tienen correlacion para evitar que se creen dos ordenes al mismo tiempo de dos instrumentos correlacionados  |
+| [HU11](HU11)           | Correlacion de instrumentos      | Como usuario quiero que la aplicacion cuente con la opcion de configurar los instrumentos que tienen correlacion para evitar que se creen dos ordenes al mismo tiempo de dos instrumentos correlacionados  |Si|
 
