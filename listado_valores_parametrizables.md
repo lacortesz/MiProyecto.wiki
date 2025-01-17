@@ -4,6 +4,7 @@
 |Descripción | Parámetro| Valor por defecto|HU Relacionada|
 |----|-------|-------|------|
 |N velas anteriores que cumplen condicion para identificar pivot| candlesRequiredForPivot|2|[HU01](HU01)|
+|N pivots a tener en cuenta para identificar tendencia (debe ser par)| pivotsRequiredForTrend|2|[HU01](HU01)|
 |N velas anteriores que cumplen condicion para identificar patron de entrada| candlesRequiredForEntryPattern|1|[HU05](HU05)|
 |% margen patron de entrada| entryValuesMargin |0.05|[HU05](HU05)|
 Número de sesiones para cálculo RSI| sesionesRSI|14|[HU06](HU06)|
